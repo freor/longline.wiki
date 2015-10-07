@@ -1,3 +1,4 @@
-Welcome to the longline wiki!
-==aa==
-===bbb===
+10.7. 제안
+1. 자신이 한 일의 진행사항을 입력할 수 있도록
+2. threads 길이 조절
+3. 한 thread 가 여러 개의 일을 가지면 클릭햇을 때 펼쳐지게
